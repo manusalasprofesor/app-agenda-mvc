@@ -1,0 +1,351 @@
+/* =========================
+   VARIABLES
+========================= */
+:root {
+    --color-bg: #f4f6f8;
+    --color-surface: #ffffff;
+    --color-primary: #4a90e2;
+    --color-primary-hover: #357ab8;
+    --color-text: #333;
+    --color-muted: #666;
+    --color-border: #ddd;
+    --color-error: #e74c3c;
+    --color-success: #2ecc71;
+
+    --radius: 0.5rem;
+    --spacing: 1rem;
+}
+
+/* =========================
+   RESET
+========================= */
+* {
+    box-sizing: border-box;
+}
+
+/* =========================
+   LAYOUT BASE
+========================= */
+body {
+    font-family: system-ui, Arial, sans-serif;
+    background: var(--color-bg);
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* =========================
+   CONTENIDO PRINCIPAL
+========================= */
+main {
+    max-width: 64rem; 
+    width: 90%;
+    margin: 2rem auto;
+    background: var(--color-surface);
+    padding: 1.5rem;
+    border-radius: var(--radius);
+    flex: 1;
+}
+
+/* =========================
+   TIPOGRAFÍA
+========================= */
+h2 {
+    margin-bottom: 1rem;
+    color: var(--color-text);
+}
+
+/* =========================
+   FORMULARIO
+========================= */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+input {
+    width: 100%;
+    padding: 0.6rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    font-size: 0.9rem;
+}
+
+/* =========================
+   BOTONES
+========================= */
+button {
+    width: 100%;
+    padding: 0.6rem;
+    border: none;
+    border-radius: var(--radius);
+    background: var(--color-primary);
+    color: #fff;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--color-primary-hover);
+}
+
+/* =========================
+   MENSAJES
+========================= */
+.error {
+    color: var(--color-error);
+    margin-bottom: 0.4rem;
+}
+
+.ok {
+    color: var(--color-success);
+    margin-bottom: 0.6rem;
+}
+
+/* =========================
+   ENLACES
+========================= */
+.btn-volver,
+.setup-link {
+    color: var(--color-primary);
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.btn-volver {
+    display: inline-block;
+    margin-top: 1rem;
+}
+
+.setup-link {
+    display: inline-block;
+    margin-bottom: 1rem;
+    font-size: 0.85rem;
+}
+
+.setup-link:hover,
+.btn-volver:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   HEADER / NAV
+========================= */
+header {
+    background: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
+}
+
+nav.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0.8rem 1.2rem;
+}
+
+.menu-left,
+.menu-right {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.usuario {
+    font-size: 0.85rem;
+    color: var(--color-text);
+
+    padding: 0.3rem 0.6rem;
+
+    background: #f0f2f5;
+    border-radius: 0.4rem;
+}
+
+.menu-right .btn {
+    font-size: 0.8rem;
+    padding: 0.4rem 0.8rem;
+}
+
+nav.menu a {
+    text-decoration: none;
+    color: var(--color-text);
+    padding: 0.4rem 0.8rem;
+    border-radius: var(--radius);
+}
+
+nav.menu a:hover {
+    background: var(--color-primary);
+    color: #fff;
+}
+
+/* =========================
+   TABLA
+========================= */
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+.tabla th {
+    background: var(--color-primary);
+    color: #fff;
+    padding: 0.6rem;
+    text-align: left;
+}
+
+.tabla td {
+    padding: 0.6rem;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.tabla tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.85rem;
+    color: var(--color-muted);
+}
+
+
+/* =========================
+   TARJETA CONTACTO PRO
+========================= */
+.card-contacto {
+    max-width: 28rem;
+    margin: 3rem auto;
+    padding: 2rem 1.5rem;
+    background: #fff;
+    border-radius: 1.25rem;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.avatar-grande {
+    width: 8rem;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 1rem;
+    margin-bottom: 1rem;
+    border: 3px solid #fff;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.avatar-placeholder {
+    width: 8rem;
+    aspect-ratio: 1 / 1;
+    margin: 0 auto 1rem;
+    border-radius: 1rem;
+    background: var(--color-border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+}
+
+.card-contacto h2 {
+    margin: 0.5rem 0 1rem;
+    font-size: 1.4rem;
+}
+
+.dato {
+    margin: 0.3rem 0;
+    font-size: 0.95rem;
+    color: var(--color-text);
+}
+
+.acciones {
+    margin-top: 1.5rem;
+    display: flex;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+.acciones a {
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    font-size: 0.85rem;
+    transition: all 0.2s ease;
+}
+
+
+.card-contacto:hover {
+    transform: translateY(-2px);
+    transition: 0.2s ease;
+}
+
+/* =========================
+   UNIFICAMOS BOTONES
+========================= */
+
+.btn {
+    display: inline-block;
+    padding: 0.55rem 1.1rem;
+    border-radius: 0.6rem;
+    font-size: 0.85rem;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    background: var(--color-primary);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #357ab8;
+}
+
+.btn-secondary {
+    background: transparent;
+    color: var(--color-primary);
+    border: 1px solid var(--color-primary);
+}
+
+.btn-secondary:hover {
+    background: var(--color-primary);
+    color: white;
+}
+
+.btn-danger {
+    background: #e74c3c;
+    color: white;
+}
+
+.btn-danger:hover {
+    background: #c0392b;
+}
+
+.btn:focus {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+}
+
+
+
+/* =========================
+   DESCRIPCIÓN
+========================= */
+.descripcion {
+    margin-top: 1rem;
+    padding: 0.75rem;
+
+    font-size: 0.9rem;
+    line-height: 1.4;
+
+    background: #f9f9f9;
+    border-radius: 0.5rem;
+
+    color: #555;
+}
